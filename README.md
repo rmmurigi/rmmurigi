@@ -1,20 +1,20 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Robert%20Murigi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Collections%20%7C%20Portfolio%20Performance%20%7C%20PAYG%20Asset%20Finance&descAlignY=58&descSize=16" alt="Robert Murigi banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:000000,100:3DAE2B&height=200&section=header&text=Robert%20Murigi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Collections%20%7C%20Portfolio%20Performance%20%7C%20PAYG%20Asset%20Finance&descAlignY=58&descSize=16" alt="Robert Murigi banner"/>
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://www.linkedin.com/in/robert-murigi-396ab1342">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2C9F8F&center=true&vCenter=true&width=600&lines=Getting+riders+back+on+the+road+%F0%9F%8F%8D%EF%B8%8F;Turning+suspended+accounts+into+cures+%F0%9F%92%B0;Data-driven+collections+%40+M-KOPA+%F0%9F%93%8A;Expanding+access+for+underserved+customers+%F0%9F%8C%8D" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3DAE2B&center=true&vCenter=true&width=600&lines=Getting+riders+back+on+the+road+%F0%9F%8F%8D%EF%B8%8F;Turning+suspended+accounts+into+cures+%F0%9F%92%B0;Data-driven+collections+%40+M-KOPA+%F0%9F%93%8A;Expanding+access+for+underserved+customers+%F0%9F%8C%8D" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Contact badges -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/robert-murigi-396ab1342"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:rmmurigi@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Based%20in-Nairobi%2C%20Kenya-006600?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/robert-murigi-396ab1342"><img src="https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:rmmurigi@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-3DAE2B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/Based%20in-Nairobi%2C%20Kenya-000000?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </p>
 
 ---
@@ -63,8 +63,8 @@ ask_me:      "How do you get a 200-day inactive rider back on the road?"
 ## 🛠️ Toolbox
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-3DAE2B?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Sheets-000000?style=for-the-badge&logo=googlesheets&logoColor=white"/>
 </p>
 
 ---
@@ -86,10 +86,10 @@ ask_me:      "How do you get a 200-day inactive rider back on the road?"
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=rmmurigi&theme=tokyonight&hide_border=true"/>
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=rmmurigi&background=000000&ring=3DAE2B&fire=3DAE2B&currStreakNum=FFFFFF&currStreakLabel=3DAE2B&sideNums=FFFFFF&sideLabels=3DAE2B&dates=98989A&stroke=3DAE2B&hide_border=true"/>
 </p>
 
 <!-- Footer wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DAE2B,45:000000,100:000000&height=100&section=footer"/>
 </p>
