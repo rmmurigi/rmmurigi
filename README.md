@@ -90,7 +90,6 @@ ask_me:      "How do you get a 200-day inactive rider back on the road?"
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rmmurigi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=rmmurigi&theme=tokyonight&hide_border=true"/>
 </p>
 
